@@ -1,0 +1,17 @@
+{
+  "domain": "lg_ir_ac",
+  "name": "LG 에어컨 (IR)",
+  "codeowners": [
+    "@dduneon"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "mqtt"
+  ],
+  "documentation": "https://github.com/dduneon/ha-lg-ir-ac",
+  "integration_type": "device",
+  "iot_class": "assumed_state",
+  "issue_tracker": "https://github.com/dduneon/ha-lg-ir-ac/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

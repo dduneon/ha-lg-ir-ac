@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "LG 에어컨 (IR)",
+        "description": "IR 리모컨 장치로 LG 에어컨을 조작합니다.",
+        "data": {
+          "topic": "IR 장치 MQTT 토픽",
+          "temperature_sensor": "실내 온도 센서 (선택)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "이미 설정되어 있습니다."
+    }
+  }
+}

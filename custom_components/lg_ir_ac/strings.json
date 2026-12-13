@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "LG air conditioner (IR)",
+        "description": "Control an LG air conditioner through an IR blaster.",
+        "data": {
+          "topic": "IR blaster MQTT topic",
+          "temperature_sensor": "Room temperature sensor (optional)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Already configured."
+    }
+  }
+}
